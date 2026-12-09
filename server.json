@@ -1,5 +1,5 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gabrielmahia/sifa-mcp",
   "description": "Demo portable reputation and skills passport; in-memory profiles, nothing verified or stored.",
   "repository": {
